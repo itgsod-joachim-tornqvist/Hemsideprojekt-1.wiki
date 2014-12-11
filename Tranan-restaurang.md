@@ -6,7 +6,7 @@ Förutom mat så gillar Cheng även att kolla på olika show:er speciellt de som
 Detta gillar han att utföra tillsammans med sin Fru samt sina jobbkollegor.
 
 Scenario: 
-Cheng har två dagar att spendera på valfri upplevelse, han har valt sina favorit intressen och dessa är att äta god mat och kolla på en exotisk fågelshow. Och stället han valde att utföra detta på är Restaurang Tranan, Hammarby Sjöstad. Han vill veta mer om den här Restaurangen samt show:er och detta gör han genom att surfa över till Tranans hemsida. Här kan han nu se exakt vilka shower som kommer 
+Cheng har två dagar att spendera på valfri upplevelse, han har valt sina favorit intressen och dessa är att äta god mat och kolla på en exotisk fågelshow. Och stället han valde att utföra detta på är Restaurang Tranan, Hammarby Sjöstad. Han vill veta mer om den här Restaurangen samt show:er och detta gör han genom att surfa över till Tranans hemsida. Här kan han nu se exakt vilka shower som kommer att ske under tiden han är i Stockholm och Läsa mer om vad Restaurangen är vad vad vi erbjuder.  
 
 Jessica Yong Senario:  Det är Jessicas och Alex 5 års firande i förhållande, hon letar efter något speciellt som serverars för dagen som kan ge midagen en bättre känsla.
 
