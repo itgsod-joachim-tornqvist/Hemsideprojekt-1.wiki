@@ -8,6 +8,10 @@ Detta gillar han att utföra tillsammans med sin Fru samt sina jobbkollegor.
 Scenario: 
 Cheng har två dagar att spendera på valfri upplevelse, han har valt sina favorit intressen och dessa är att äta god mat och kolla på en exotisk fågelshow. Och stället han valde att utföra detta på är Restaurang Tranan, Hammarby Sjöstad. Han vill veta mer om den här Restaurangen samt show:er och detta gör han genom att surfa över till Tranans hemsida. Här kan han nu se exakt vilka shower som kommer 
 
+Jessica Yong Senario:  Det är Jessicas och Alex 5 års firande i förhållande, hon letar efter något speciellt som serverars för dagen som kan ge midagen en bättre känsla.
+
+Bill Jacye Sernario: Bill har hört tallas om Tranans bra mat och vill kolla vilka måltider som serveras och vad som serveras till.
+
 
 
 Jessica Yong är 25 år och kommer från Korea och bor just nu i Stockholm. Hon älskar musik, kläder och att sola på sommaren och är också mycket bra på att rita och att laga mat men hon hatar vinter och kyla. Hon studerar till att bli lärare inom bild och hon gör sitt bästa för att få bra betyg i skolan. Hon spenderar ofta sin fri tid med sina kompisar ute och fikar och handlar kläder eftersom hennes mamma är en multimiljonär som skämmer ut henne med pengar. Jessica är i ett förhållande med sin pojkvän Alex som är läkare.
