@@ -17,3 +17,7 @@ Bill Jacye Sernario: Bill har hört tallas om Tranans bra mat och vill kolla vil
 Jessica Yong är 25 år och kommer från Korea och bor just nu i Stockholm. Hon älskar musik, kläder och att sola på sommaren och är också mycket bra på att rita och att laga mat men hon hatar vinter och kyla. Hon studerar till att bli lärare inom bild och hon gör sitt bästa för att få bra betyg i skolan. Hon spenderar ofta sin fri tid med sina kompisar ute och fikar och handlar kläder eftersom hennes mamma är en multimiljonär som skämmer ut henne med pengar. Jessica är i ett förhållande med sin pojkvän Alex som är läkare.
 
 Bill Jacye är 45 år och kommer från Murica, han jobbar inom ekonomi och äger sin egen bank. Han älskar natur och exotiska djur. Han är i Sverige på affärs resa och bor på grand hotel under tiden. Med sig har han sin fru Kattie som har varit gifta i 15 år. Han är mycket smart och är mycket bra på att spela golf. Han gillar unika upplevelser och nya upptäckter. 
+
+**Lektion 3**
+
+Tranan tar in kunder som är framgångsrika och kan spendera mycket pengar på bra och unik mat. barn och husdjur är förbjudna.
