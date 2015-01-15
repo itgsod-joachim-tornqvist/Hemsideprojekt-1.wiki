@@ -26,3 +26,7 @@ Tranan tar in kunder som är framgångsrika och kan spendera mycket pengar på b
 CRAP och Rule of Thirds: Vi har tänkt mycket på Rule of Thirds och därav kommer vi implementera det mycket i vår design. Vi har vår Stora huvudmeny där personer kan gå från sida till sida, t.ex. Kolla vilken mat och vilka drycker vi erbjuder, hur de kan kontakta oss osv. Detta är placerat på översta vågräta linjen i rule of thirds. 
 
 Vi kommer använda oss av en mild och ljus bakgrundsbild på våran sida för att dra så lite uppmärksamhet mot den som möjligt. Vi kommer att ha lite mörkare och mer kontrast i de områdena vi vill att kunderna ska se, som t.ex. Vår huvudmeny, reklamen och liknande. 
+![](https://raw.githubusercontent.com/itgsod-joachim-tornqvist/Hemsideprojekt-1/master/Image/Drycker.png)
+![](https://raw.githubusercontent.com/itgsod-joachim-tornqvist/Hemsideprojekt-1/master/Image/KontaktaOss.png)
+![](https://raw.githubusercontent.com/itgsod-joachim-tornqvist/Hemsideprojekt-1/master/Image/Mat.png)
+![](https://raw.githubusercontent.com/itgsod-joachim-tornqvist/Hemsideprojekt-1/master/Image/Startpage.png)
