@@ -30,6 +30,8 @@ Vi kommer använda oss av en mild och ljus bakgrundsbild på våran sida för at
 Feedback från Jester W & Andreas L:
 Lite små-rörig men det rättades till någorlunda snabbt. Personas och scenarion var inte "spot on" men även det fixades till därefter. Detta var inte det viktigaste vi fokuserade på att ge feedback till, vi fokuserade på att kolla innehållet i CRAP och Rule of Thirds. Joachims och Thomas CRAP samt Rule of Thirds var inte vidare utförligt gjord, det saknades mycket information om hur de hade tänkt. 
 
+Feedback från Marcus & Fuat:
+Saknar en målanalys, är lite rörigt när det gäller personas och scenarios då personas brukar vara innan scenarios kommer, annars ser det bra ut.
 
 ![](https://raw.githubusercontent.com/itgsod-joachim-tornqvist/Hemsideprojekt-1/master/Image/Drycker.png)
 ![](https://raw.githubusercontent.com/itgsod-joachim-tornqvist/Hemsideprojekt-1/master/Image/KontaktaOss.png)
