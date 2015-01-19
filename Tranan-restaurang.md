@@ -25,7 +25,11 @@ Tranan tar in kunder som är framgångsrika och kan spendera mycket pengar på b
 1.4
 CRAP och Rule of Thirds: Vi har tänkt mycket på Rule of Thirds och därav kommer vi implementera det mycket i vår design. Vi har vår Stora huvudmeny där personer kan gå från sida till sida, t.ex. Kolla vilken mat och vilka drycker vi erbjuder, hur de kan kontakta oss osv. Detta är placerat på översta vågräta linjen i rule of thirds. 
 
-Vi kommer använda oss av en mild och ljus bakgrundsbild på våran sida för att dra så lite uppmärksamhet mot den som möjligt. Vi kommer att ha lite mörkare och mer kontrast i de områdena vi vill att kunderna ska se, som t.ex. Vår huvudmeny, reklamen och liknande. 
+Vi kommer använda oss av en mild och ljus bakgrundsbild på våran sida för att dra så lite uppmärksamhet mot den som möjligt. Vi kommer att ha lite mörkare och mer kontrast i de områdena vi vill att kunderna ska se, som t.ex. Vår huvudmeny, reklamen och liknande.
+
+**Lektion 4**
+
+Overall rapport om hela arbetet över veckorna: Vi börja med att diskutera vilken sorts resturang vi ville ha, vi kom sedan överens om en resturang för exotiska fåglar och vi börja jobba på vår design och plan över hemsidan. Thomas tog hand om stor del av designen och strukturen av hemsidan, från logan till placeringen av objekt på hemsidan. Jocke tog stor del av kodningen av hemsidan med hjälp av Thomas för att see till att allt var som vi tänkte och diskutera förändringar.     
 
 Feedback från Jester W & Andreas L:
 Lite små-rörig men det rättades till någorlunda snabbt. Personas och scenarion var inte "spot on" men även det fixades till därefter. Detta var inte det viktigaste vi fokuserade på att ge feedback till, vi fokuserade på att kolla innehållet i CRAP och Rule of Thirds. Joachims och Thomas CRAP samt Rule of Thirds var inte vidare utförligt gjord, det saknades mycket information om hur de hade tänkt. 
