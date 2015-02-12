@@ -20,12 +20,17 @@ Bill Jacye är 45 år och kommer från Murica, han jobbar inom ekonomi och äger
 
 **Lektion 3**
 
-Tranan tar in kunder som är framgångsrika och kan spendera mycket pengar på bra och unik mat. barn och husdjur är förbjudna.
+Tranan tar in kunder som är framgångsrika och kan spendera mycket pengar på bra och unik mat. 
+PS. barn och husdjur är förbjudna.
 
 1.4
-CRAP och Rule of Thirds: Vi har tänkt mycket på Rule of Thirds och därav kommer vi implementera det mycket i vår design. Vi har vår Stora huvudmeny där personer kan gå från sida till sida, t.ex. Kolla vilken mat och vilka drycker vi erbjuder, hur de kan kontakta oss osv. Detta är placerat på översta vågräta linjen i rule of thirds. 
+CRAP och Rule of Thirds: Vi har tänkt mycket på Rule of Thirds och därav kommer vi implementera det mycket i vår design. Vi har vår Stora huvudmeny som erbjuder personer att gå från sida till sida, t.ex. Kolla vilken mat och vilka drycker vi erbjuder, hur de kan kontakta oss osv. Detta är placerat på översta vågräta linjen i rule of third för att dra så mycket uppmärksamhet som möjligt från kunderna. 
 
 Vi kommer använda oss av en mild och ljus bakgrundsbild på våran sida för att dra så lite uppmärksamhet mot den som möjligt. Vi kommer att ha lite mörkare och mer kontrast i de områdena vi vill att kunderna ska se, som t.ex. Vår huvudmeny, reklamen och liknande.
+
+Vi kommer försöka implementera färger som sticker ut så mycket som möjligt där vi vill få kundens ögon att hamna utan att göra det uppenbart.
+
+cRAp, vi kommer använda återupprepande likheter mellan våra sidor för att följa ett tema. Detta kommer göra så att sidan blir vänligare för ögat detta gäller även att vi kommer centrera vår sida så bra i kan s¨att 
 
 **Lektion 4**
 
